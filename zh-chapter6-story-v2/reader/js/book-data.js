@@ -63,9 +63,9 @@ window.BOOK_DATA = {
         {
           "label": "開始讀繪本",
           "rect": [
-            75,
-            78,
-            24,
+            73,
+            72,
+            23,
             18
           ],
           "open": true

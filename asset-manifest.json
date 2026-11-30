@@ -1,6 +1,6 @@
 {
-  "version": "430249aade1c77d1",
-  "total_bytes": 621742240,
+  "version": "02f2801d7a430897",
+  "total_bytes": 621779642,
   "speech_edition": "chapter1-approved-v18-unchanged;chapter2-fixed-Qwen-v1;chapter3-fixed-Qwen-v1;chapter4-fixed-Qwen-v1;chapter5-fixed-Qwen-v1;chapter6-fixed-Qwen-v1;chapter7-fixed-Qwen-v1;chapter8-fixed-Qwen-v1;chapter9-fixed-Qwen-v1;chapter10-fixed-Qwen-v1;chapter11-fixed-Qwen-v1;chapter12-fixed-Qwen-v1;chapter13-fixed-Qwen-v1;chapter14-fixed-Qwen-v1;chapter15-fixed-Qwen-v1;chapter16-fixed-Qwen-v1",
   "ui_edition": "whole-shelf-and-one-tap-reader-v21",
   "cache_policy": 20,
@@ -7394,8 +7394,8 @@
     },
     {
       "url": "./zh-chapter2-story-v2/read.html",
-      "bytes": 7577,
-      "sha256": "9605eead31078b208dd493f26ab49cf1cb15794d574896f8752b9340241d14a6",
+      "bytes": 7706,
+      "sha256": "7ceb4e848728d945e56d63fd16030c0049adc7a6ae29e952413bd0efa2251a37",
       "core": false
     },
     {
@@ -7411,9 +7411,9 @@
       "core": false
     },
     {
-      "url": "./zh-chapter2-story-v2/reader/js/book-data.js",
-      "bytes": 54872,
-      "sha256": "ff9e84a5c4d8e61b1f973731efdd9797687d13c19a5cca557a82f7edaf07218a",
+      "url": "./zh-chapter2-story-v2/reader/js/book-data-v3.js",
+      "bytes": 66807,
+      "sha256": "904006f2f8ac6b26caca8f088c8c28feeb6e3326af2be0d51db3eef4d86dc06a",
       "core": false
     },
     {
@@ -7453,7 +7453,7 @@
       "core": false
     },
     {
-      "url": "./zh-chapter2-story-v2/reader/js/zh-activity.js",
+      "url": "./zh-chapter2-story-v2/reader/js/zh-activity-v3.js",
       "bytes": 11044,
       "sha256": "a19b8df7c327a13521557631fa99cb8d34d990c8ea387365d3160e67ccc38b0a",
       "core": false
@@ -7483,13 +7483,13 @@
       "core": false
     },
     {
-      "url": "./zh-chapter2-story-v2/reader/web.css",
-      "bytes": 4256,
-      "sha256": "85e3ee94e8f551b24e2dbc0311d62b0ed7db5e75741f300f5df5bff2581efb8e",
+      "url": "./zh-chapter2-story-v2/reader/web-v3.css",
+      "bytes": 4897,
+      "sha256": "e663aa3f01f63a6c31d325d3dcc36a96fb5a8d8a0bb6ee804aa1ca3b6b3c7b69",
       "core": false
     },
     {
-      "url": "./zh-chapter2-story-v2/reader/zh-activity.css",
+      "url": "./zh-chapter2-story-v2/reader/zh-activity-v3.css",
       "bytes": 2469,
       "sha256": "c7bdbf1a138ec174cab9fe45afbb2304307c3f20e05d1c5c003c5f42e5bd94fb",
       "core": false
@@ -7958,8 +7958,8 @@
     },
     {
       "url": "./zh-chapter3-story-v2/read.html",
-      "bytes": 7565,
-      "sha256": "02c685a7b324fe228aedcfa78834cc1ecaf2f8826d44c5b3f22bb5e0ee7bf9d7",
+      "bytes": 7694,
+      "sha256": "850fb44988883430545257ff7798f34416ad98a62a152ebd4df56d33a257ae3a",
       "core": false
     },
     {
@@ -7975,9 +7975,9 @@
       "core": false
     },
     {
-      "url": "./zh-chapter3-story-v2/reader/js/book-data.js",
-      "bytes": 47524,
-      "sha256": "27989760efc38509b84d767bbe3bfdf77ce199952fcf48b2c32d0936c951a289",
+      "url": "./zh-chapter3-story-v2/reader/js/book-data-v3.js",
+      "bytes": 57685,
+      "sha256": "2124d414a341f06fe7fbcf61f58936dca5697bdfb9bab998a9e0ff8ce2e0a945",
       "core": false
     },
     {
@@ -8017,7 +8017,7 @@
       "core": false
     },
     {
-      "url": "./zh-chapter3-story-v2/reader/js/zh-activity.js",
+      "url": "./zh-chapter3-story-v2/reader/js/zh-activity-v3.js",
       "bytes": 11044,
       "sha256": "a19b8df7c327a13521557631fa99cb8d34d990c8ea387365d3160e67ccc38b0a",
       "core": false
@@ -8047,13 +8047,13 @@
       "core": false
     },
     {
-      "url": "./zh-chapter3-story-v2/reader/web.css",
-      "bytes": 4256,
-      "sha256": "85e3ee94e8f551b24e2dbc0311d62b0ed7db5e75741f300f5df5bff2581efb8e",
+      "url": "./zh-chapter3-story-v2/reader/web-v3.css",
+      "bytes": 4897,
+      "sha256": "e663aa3f01f63a6c31d325d3dcc36a96fb5a8d8a0bb6ee804aa1ca3b6b3c7b69",
       "core": false
     },
     {
-      "url": "./zh-chapter3-story-v2/reader/zh-activity.css",
+      "url": "./zh-chapter3-story-v2/reader/zh-activity-v3.css",
       "bytes": 2469,
       "sha256": "c7bdbf1a138ec174cab9fe45afbb2304307c3f20e05d1c5c003c5f42e5bd94fb",
       "core": false
@@ -8624,8 +8624,8 @@
     },
     {
       "url": "./zh-chapter4-story-v2/read.html",
-      "bytes": 7601,
-      "sha256": "a64b356cccef775018810092c013f5c38d5b28b5ce773be5328add9cd15ac1db",
+      "bytes": 7730,
+      "sha256": "20fd7ad1b0ac58170697761b07cf09d2b7c797c9a27e672631c876c36c302556",
       "core": false
     },
     {
@@ -8641,9 +8641,9 @@
       "core": false
     },
     {
-      "url": "./zh-chapter4-story-v2/reader/js/book-data.js",
-      "bytes": 57694,
-      "sha256": "f21450e071231fd6d51a2cdacd2f3709610770df159a14be7f656714105a25b0",
+      "url": "./zh-chapter4-story-v2/reader/js/book-data-v3.js",
+      "bytes": 69150,
+      "sha256": "e3fe72c0bb40e08ea014eeffb5ba3db9fa2a60d4349536852310e0a48a7ff488",
       "core": false
     },
     {
@@ -8683,7 +8683,7 @@
       "core": false
     },
     {
-      "url": "./zh-chapter4-story-v2/reader/js/zh-activity.js",
+      "url": "./zh-chapter4-story-v2/reader/js/zh-activity-v3.js",
       "bytes": 11044,
       "sha256": "a19b8df7c327a13521557631fa99cb8d34d990c8ea387365d3160e67ccc38b0a",
       "core": false
@@ -8713,13 +8713,13 @@
       "core": false
     },
     {
-      "url": "./zh-chapter4-story-v2/reader/web.css",
-      "bytes": 4256,
-      "sha256": "85e3ee94e8f551b24e2dbc0311d62b0ed7db5e75741f300f5df5bff2581efb8e",
+      "url": "./zh-chapter4-story-v2/reader/web-v3.css",
+      "bytes": 4897,
+      "sha256": "e663aa3f01f63a6c31d325d3dcc36a96fb5a8d8a0bb6ee804aa1ca3b6b3c7b69",
       "core": false
     },
     {
-      "url": "./zh-chapter4-story-v2/reader/zh-activity.css",
+      "url": "./zh-chapter4-story-v2/reader/zh-activity-v3.css",
       "bytes": 2469,
       "sha256": "c7bdbf1a138ec174cab9fe45afbb2304307c3f20e05d1c5c003c5f42e5bd94fb",
       "core": false
@@ -9206,8 +9206,8 @@
     },
     {
       "url": "./zh-chapter5-story-v2/read.html",
-      "bytes": 7577,
-      "sha256": "e5d816427883432d5e59ffa2f87f11f3cd9e4211f3f8369a1f62262d813b4edd",
+      "bytes": 7706,
+      "sha256": "7fa3e1e630043089ca02b1df232af6087b4322dabae8addf181439340ad4b394",
       "core": false
     },
     {
@@ -9223,7 +9223,7 @@
       "core": false
     },
     {
-      "url": "./zh-chapter5-story-v2/reader/js/book-data.js",
+      "url": "./zh-chapter5-story-v2/reader/js/book-data-v3.js",
       "bytes": 42333,
       "sha256": "e658b2bd050780e462d5195d1915bc53788d7f67e01417bba7e03792848d4ef1",
       "core": false
@@ -9265,7 +9265,7 @@
       "core": false
     },
     {
-      "url": "./zh-chapter5-story-v2/reader/js/zh-activity.js",
+      "url": "./zh-chapter5-story-v2/reader/js/zh-activity-v3.js",
       "bytes": 11044,
       "sha256": "a19b8df7c327a13521557631fa99cb8d34d990c8ea387365d3160e67ccc38b0a",
       "core": false
@@ -9295,13 +9295,13 @@
       "core": false
     },
     {
-      "url": "./zh-chapter5-story-v2/reader/web.css",
-      "bytes": 4256,
-      "sha256": "85e3ee94e8f551b24e2dbc0311d62b0ed7db5e75741f300f5df5bff2581efb8e",
+      "url": "./zh-chapter5-story-v2/reader/web-v3.css",
+      "bytes": 4897,
+      "sha256": "e663aa3f01f63a6c31d325d3dcc36a96fb5a8d8a0bb6ee804aa1ca3b6b3c7b69",
       "core": false
     },
     {
-      "url": "./zh-chapter5-story-v2/reader/zh-activity.css",
+      "url": "./zh-chapter5-story-v2/reader/zh-activity-v3.css",
       "bytes": 2469,
       "sha256": "c7bdbf1a138ec174cab9fe45afbb2304307c3f20e05d1c5c003c5f42e5bd94fb",
       "core": false
@@ -9584,8 +9584,8 @@
     },
     {
       "url": "./zh-chapter6-story-v2/read.html",
-      "bytes": 7541,
-      "sha256": "75b83fb7d84f82999d6fb759406bf484bfaa156e02f830ebfd8b13e062c78ab4",
+      "bytes": 7670,
+      "sha256": "696f42e9491991b06f11852374e017860ca6234212593a01bc74b60bf8792ca3",
       "core": false
     },
     {
@@ -9601,7 +9601,7 @@
       "core": false
     },
     {
-      "url": "./zh-chapter6-story-v2/reader/js/book-data.js",
+      "url": "./zh-chapter6-story-v2/reader/js/book-data-v3.js",
       "bytes": 20462,
       "sha256": "7259c5b32408e8fe52f2f1e30d137bfcfbbbe2803678bfa921c314b0565bf489",
       "core": false
@@ -9643,7 +9643,7 @@
       "core": false
     },
     {
-      "url": "./zh-chapter6-story-v2/reader/js/zh-activity.js",
+      "url": "./zh-chapter6-story-v2/reader/js/zh-activity-v3.js",
       "bytes": 11044,
       "sha256": "a19b8df7c327a13521557631fa99cb8d34d990c8ea387365d3160e67ccc38b0a",
       "core": false
@@ -9673,13 +9673,13 @@
       "core": false
     },
     {
-      "url": "./zh-chapter6-story-v2/reader/web.css",
-      "bytes": 4256,
-      "sha256": "85e3ee94e8f551b24e2dbc0311d62b0ed7db5e75741f300f5df5bff2581efb8e",
+      "url": "./zh-chapter6-story-v2/reader/web-v3.css",
+      "bytes": 4897,
+      "sha256": "e663aa3f01f63a6c31d325d3dcc36a96fb5a8d8a0bb6ee804aa1ca3b6b3c7b69",
       "core": false
     },
     {
-      "url": "./zh-chapter6-story-v2/reader/zh-activity.css",
+      "url": "./zh-chapter6-story-v2/reader/zh-activity-v3.css",
       "bytes": 2469,
       "sha256": "c7bdbf1a138ec174cab9fe45afbb2304307c3f20e05d1c5c003c5f42e5bd94fb",
       "core": false

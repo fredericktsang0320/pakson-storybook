@@ -149,14 +149,6 @@ document.addEventListener('DOMContentLoaded',()=>{
   paint();
   return ()=>{listeners.abort();resize.disconnect();cancelAnimationFrame(frame);ring.remove();};
  }
- function pickNextPos(targets){
-  const hits=(r,z)=>!(r[0]+r[2]<=z[0]||r[0]>=z[2]||r[1]+r[3]<=z[1]||r[1]>=z[3]);
-  const zones=[['rmid',[86,42,99,58]],['tr',[85,1,99,18]],['br',[76,83,91,99]]];
-  for(const [name,z] of zones){
-   if(!targets.some(t=>!t.open&&t.rect&&hits(t.rect,z)))return name;
-  }
-  return 'tr';
- }
  function update(){
   const reader=window.paksonReader;
   if(!reader?.state.ready||reader.state.turning){
@@ -172,10 +164,6 @@ document.addEventListener('DOMContentLoaded',()=>{
    return;
   }
   current=page.page_id;
-  const isQuiz=page.targets?.some(target=>!target.open)??false;
-  shell.toggleAttribute('data-zh-quiz',isQuiz);
-  if(isQuiz)shell.setAttribute('data-zh-next-pos',pickNextPos(page.targets||[]));
-  else shell.removeAttribute('data-zh-next-pos');
   videoEvents?.abort();
   if(video){video.removeAttribute('src');video.load();}
   syncVideo=null;
