@@ -1,6 +1,6 @@
 {
-  "version": "22fb1010d7854895",
-  "total_bytes": 621862926,
+  "version": "792010483afa50cb",
+  "total_bytes": 621883929,
   "speech_edition": "chapter1-approved-v18-unchanged;chapter2-fixed-Qwen-v1;chapter3-fixed-Qwen-v1;chapter4-fixed-Qwen-v1;chapter5-fixed-Qwen-v1;chapter6-fixed-Qwen-v1;chapter7-fixed-Qwen-v1;chapter8-fixed-Qwen-v1;chapter9-fixed-Qwen-v1;chapter10-fixed-Qwen-v1;chapter11-fixed-Qwen-v1;chapter12-fixed-Qwen-v1;chapter13-fixed-Qwen-v1;chapter14-fixed-Qwen-v1;chapter15-fixed-Qwen-v1;chapter16-fixed-Qwen-v1",
   "ui_edition": "whole-shelf-and-one-tap-reader-v21",
   "cache_policy": 20,
@@ -177,7 +177,7 @@
     {
       "url": "./chapter10/read.html",
       "bytes": 7871,
-      "sha256": "77044485d59340fc233f8bb70b875c9bdc205ce0a3d49f3721ba6442845aed95",
+      "sha256": "b0bf5490aaac330c34ac58a6383562445db49825a412cd56932aa4ef57f8c503",
       "core": false
     },
     {
@@ -489,7 +489,7 @@
     {
       "url": "./chapter11/read.html",
       "bytes": 7877,
-      "sha256": "6e9afa1663c49f41ddd3d04b8f747992ece25ec5948d39e3f8dc89e7c4ce76ad",
+      "sha256": "9389c11cb0dd80f90c1b76a824ff152079add2c7686b7e3de768164d7dc3aa15",
       "core": false
     },
     {
@@ -801,7 +801,7 @@
     {
       "url": "./chapter12/read.html",
       "bytes": 7901,
-      "sha256": "07f2f8b02e5209b536b1bae763de960e9841733330f57a12a69ea3c7592c8508",
+      "sha256": "d819ddf9751eedeb13f23b075607839ce9ca558906f2ff11c644cdb25346e94e",
       "core": false
     },
     {
@@ -1155,7 +1155,7 @@
     {
       "url": "./chapter13/read.html",
       "bytes": 7880,
-      "sha256": "2ac03a5977f6731e74a27fd5e4a8ea9778241daff94af32cbd890bf32cac72b5",
+      "sha256": "d35243044ecefc366d28b840e1e37882c1e2fe5503a8e99f385afaaf24cc2808",
       "core": false
     },
     {
@@ -1503,7 +1503,7 @@
     {
       "url": "./chapter14/read.html",
       "bytes": 7838,
-      "sha256": "9449f295e5a98fcb0730cbb784c1fc1b5365a781d2d4f778f51ba2e624cfe32c",
+      "sha256": "4e7db9618007e57a12f3f2e425541b50dfb6c457708d240e88b9f121cf231760",
       "core": false
     },
     {
@@ -1911,7 +1911,7 @@
     {
       "url": "./chapter15/read.html",
       "bytes": 7874,
-      "sha256": "a5ccf983c0895c5922e707758737e331624b51e57d35bea47e02a56d0b4b2796",
+      "sha256": "fd71b91b225230bee8d97587b79c048bf459ef96c3905e0d0ed89a811e1c84d3",
       "core": false
     },
     {
@@ -2169,7 +2169,7 @@
     {
       "url": "./chapter16/read.html",
       "bytes": 7865,
-      "sha256": "7bb106025fc9d0d740a7b1ab1b98e4570ca69f2c4973c9dad2fa0a5007396ae4",
+      "sha256": "7320e4a78329dc5079d4f1d11405705f21dc003aa51c0f361bbbc98d5bf7d1e9",
       "core": false
     },
     {
@@ -2535,7 +2535,7 @@
     {
       "url": "./chapter2/read.html",
       "bytes": 7905,
-      "sha256": "7e75cc6865c034eba44ff94dec86d538f3d498be28e17a70ae7ae5e5222350db",
+      "sha256": "2e349b92afcc632f15058b89be7ad49a43d3867b428459594b7a137a2755804e",
       "core": true
     },
     {
@@ -2913,7 +2913,7 @@
     {
       "url": "./chapter3/read.html",
       "bytes": 7865,
-      "sha256": "fc7eb4d6060644a0dd99a659ccc593aeb62b7cca20738f1e4fb16fa63ebe1356",
+      "sha256": "1a818815c3a5c65df38488abe8624fb7da53c7c3c4fcf7bb599998c79a39383d",
       "core": false
     },
     {
@@ -3243,7 +3243,7 @@
     {
       "url": "./chapter4/read.html",
       "bytes": 7853,
-      "sha256": "8fb699b9442b5f11209d911cd8cc364c3fb6040d3aedb2a9618b300754b4d6fe",
+      "sha256": "3d0e777d85499c9c3abfdab5fee1c7577fcdeaea6a76d230290ef348b071a9b7",
       "core": false
     },
     {
@@ -3561,7 +3561,7 @@
     {
       "url": "./chapter5/read.html",
       "bytes": 7850,
-      "sha256": "afcfe123548173c25d01ab38f7e5edbaaca118c68512bc26e859b7e258eef6cf",
+      "sha256": "f32382c04b5fe25c6228dd6ad177dfe14b7e94217372df66a9414ce2c6fc881d",
       "core": false
     },
     {
@@ -3897,7 +3897,7 @@
     {
       "url": "./chapter6/read.html",
       "bytes": 7850,
-      "sha256": "6f147e14249e99071969a24aa5247a474e96ec7e94c9ce21bf277a8c50c48b0a",
+      "sha256": "a13c14237fd8d6e14cf0b9cec0e2ce38381e68683f9e11e972d168aaf935d3dc",
       "core": false
     },
     {
@@ -4293,7 +4293,7 @@
     {
       "url": "./chapter7/read.html",
       "bytes": 7859,
-      "sha256": "d44b215661193e2b2b894985c1a83f58e12c60bf3e9b57fa4981cedc5e0cd16e",
+      "sha256": "35447cd5312988715ab84038e7e8548be456e16faf8f0b4c857fff6b29a9fe2f",
       "core": false
     },
     {
@@ -4557,7 +4557,7 @@
     {
       "url": "./chapter8/read.html",
       "bytes": 7877,
-      "sha256": "a69ee14db65e31193530485f7b28830773bd92c57455937b9b16232869bb3e56",
+      "sha256": "ae37577e602ef3b4ad123efdf5336b548fa404b1829ede9589b99c63e93e7e3c",
       "core": false
     },
     {
@@ -4893,7 +4893,7 @@
     {
       "url": "./chapter9/read.html",
       "bytes": 7877,
-      "sha256": "0eabcee3a0cb3a1706c151007d10c46e83ee48ba790b6dce9033bd83a42c990e",
+      "sha256": "dc91d0e549bef93b3fd3b708c3d6badc2524cc4be76169ef8b55c90ace394718",
       "core": false
     },
     {
@@ -5211,7 +5211,7 @@
     {
       "url": "./chinese-books.html",
       "bytes": 1814,
-      "sha256": "0a1e95c74a6eddc5a8f7175581b7f6e11bd7f866bb4d1714f7dd5ad814e1179e",
+      "sha256": "f0f56f4cf774bbcfd3c0f16681a5b00c5b6502c365be964dfaa79b3e0faccc69",
       "core": true
     },
     {
@@ -5241,7 +5241,7 @@
     {
       "url": "./english-books.html",
       "bytes": 2304,
-      "sha256": "3d62f1f61a781e510498eb7d84b8ea7ad02a4e142351205b2d28f74e00d53e52",
+      "sha256": "3654846b31aa70be7982fd15bff51e90b137d7de764bdd62be2129a0ec578609",
       "core": true
     },
     {
@@ -5397,7 +5397,7 @@
     {
       "url": "./read-v23.html",
       "bytes": 7966,
-      "sha256": "013d301d12cb19cd34bcd284ff915b4ecfc7424bba3f51fdba51944b94af8bba",
+      "sha256": "25f7d99bf09d6ceed3f1b24d25ad3e999674f382fb2d83996b9315b2cf1503dd",
       "core": true
     },
     {
@@ -6129,7 +6129,7 @@
     {
       "url": "./zh-chapter1-story-v11/read.html",
       "bytes": 7388,
-      "sha256": "e6595352443155cc5f2ba94015c924992c7fef3ea3cbcbeb5fa5e4af2bdd92f4",
+      "sha256": "0fdd50ec21ab317338c2ebed681a873d6a2879f8036504b449a7e2ee7a20983a",
       "core": false
     },
     {
@@ -7395,7 +7395,7 @@
     {
       "url": "./zh-chapter2-story-v2/read.html",
       "bytes": 7706,
-      "sha256": "530218edd8165b08438ef7133742e1f1862fb96ec62d6feb6871bfe2a26c3ebb",
+      "sha256": "a9f0e4ab8d8520a9250bb1a6629b04a2d4b3fc2b953353fe91e3226da127964f",
       "core": false
     },
     {
@@ -7959,7 +7959,7 @@
     {
       "url": "./zh-chapter3-story-v2/read.html",
       "bytes": 7694,
-      "sha256": "478a7f87729521c6d00ec667d0003c8453151d4e1226e6458519285772213576",
+      "sha256": "27e4f0e675faf413bf41200d91f9f71ba514180064e59f99b0c792d86a68e73c",
       "core": false
     },
     {
@@ -8625,7 +8625,7 @@
     {
       "url": "./zh-chapter4-story-v2/read.html",
       "bytes": 7730,
-      "sha256": "7cb5c02e46815ed2a6ff62b805d49ed6bf38e6bad896d83eee0325579e791883",
+      "sha256": "b4730bc1ce1f6fbab29a0e98ef4b51fb867fbef91ce6dbad9c43830ec5f7fe7f",
       "core": false
     },
     {
@@ -9207,7 +9207,7 @@
     {
       "url": "./zh-chapter5-story-v2/read.html",
       "bytes": 7706,
-      "sha256": "af5c83ba405173dd84b4b2696d6be4ede882359e28e488cbb23d18151091a2ad",
+      "sha256": "b844554e0e3d6ba4b2308fe3cd9b2c91c26bcd77bc0b9fbed5f4dcf77a4b0fc1",
       "core": false
     },
     {
@@ -9585,7 +9585,7 @@
     {
       "url": "./zh-chapter6-story-v2/read.html",
       "bytes": 7670,
-      "sha256": "eee149a434902ff40473ca21e022dc7a45281e3eb42329632bff0adb5040161a",
+      "sha256": "969ccbac7e9f7eea752b69d90ca68c52bc20493237b6d4c9e2fd7e3f0bd5687e",
       "core": false
     },
     {
@@ -9737,6 +9737,18 @@
       "bytes": 11102,
       "sha256": "353f1b9b32b1d8f439e885f27c06b53bbb9d9a7743c6448b3f7f32658e566630",
       "core": false
+    },
+    {
+      "url": "./reading-progress-v4.js",
+      "bytes": 16483,
+      "sha256": "ccc0afe8d66793d1b455663d4d63940729709662876d6e4526cc64cf669c72a0",
+      "core": true
+    },
+    {
+      "url": "./reading-progress-v4.css",
+      "bytes": 4520,
+      "sha256": "5b50d3d7dbb96b5f631e58ddb08f99e154f46cb1f383103e5e04e818c8e97421",
+      "core": true
     }
   ],
   "book_art_revisions": {
