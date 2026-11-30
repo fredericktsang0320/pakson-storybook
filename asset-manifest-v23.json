@@ -1,6 +1,6 @@
 {
-  "version": "792010483afa50cb",
-  "total_bytes": 621883929,
+  "version": "8139cc4c0f58402d",
+  "total_bytes": 621906755,
   "speech_edition": "chapter1-approved-v18-unchanged;chapter2-fixed-Qwen-v1;chapter3-fixed-Qwen-v1;chapter4-fixed-Qwen-v1;chapter5-fixed-Qwen-v1;chapter6-fixed-Qwen-v1;chapter7-fixed-Qwen-v1;chapter8-fixed-Qwen-v1;chapter9-fixed-Qwen-v1;chapter10-fixed-Qwen-v1;chapter11-fixed-Qwen-v1;chapter12-fixed-Qwen-v1;chapter13-fixed-Qwen-v1;chapter14-fixed-Qwen-v1;chapter15-fixed-Qwen-v1;chapter16-fixed-Qwen-v1",
   "ui_edition": "whole-shelf-and-one-tap-reader-v21",
   "cache_policy": 20,
@@ -177,7 +177,7 @@
     {
       "url": "./chapter10/read.html",
       "bytes": 7871,
-      "sha256": "b0bf5490aaac330c34ac58a6383562445db49825a412cd56932aa4ef57f8c503",
+      "sha256": "9944272a0e67910470c95c66c1168666bde572f2a0d0fb73f73a6a3ff450ebc7",
       "core": false
     },
     {
@@ -489,7 +489,7 @@
     {
       "url": "./chapter11/read.html",
       "bytes": 7877,
-      "sha256": "9389c11cb0dd80f90c1b76a824ff152079add2c7686b7e3de768164d7dc3aa15",
+      "sha256": "2f7781779be4280b966c0467d2266392a86107406118f6280f9a8db0009c343b",
       "core": false
     },
     {
@@ -801,7 +801,7 @@
     {
       "url": "./chapter12/read.html",
       "bytes": 7901,
-      "sha256": "d819ddf9751eedeb13f23b075607839ce9ca558906f2ff11c644cdb25346e94e",
+      "sha256": "c82151a5f6bea592f83358ca31c9d973c94de254c26de80bc35c12185a05cf21",
       "core": false
     },
     {
@@ -1155,7 +1155,7 @@
     {
       "url": "./chapter13/read.html",
       "bytes": 7880,
-      "sha256": "d35243044ecefc366d28b840e1e37882c1e2fe5503a8e99f385afaaf24cc2808",
+      "sha256": "94ab754dc9d70c2e9d42a54ec9e5f353a91ffd029f110d894cedc46fac631c4a",
       "core": false
     },
     {
@@ -1503,7 +1503,7 @@
     {
       "url": "./chapter14/read.html",
       "bytes": 7838,
-      "sha256": "4e7db9618007e57a12f3f2e425541b50dfb6c457708d240e88b9f121cf231760",
+      "sha256": "9f80faa393dcd3dfd673aff67268f51c503cbd7cddbcfc23cf9f5a5f1c6a8033",
       "core": false
     },
     {
@@ -1911,7 +1911,7 @@
     {
       "url": "./chapter15/read.html",
       "bytes": 7874,
-      "sha256": "fd71b91b225230bee8d97587b79c048bf459ef96c3905e0d0ed89a811e1c84d3",
+      "sha256": "c69badccb764e3583a110d238556526b01be478df05d753c12a8730eeaa83eb9",
       "core": false
     },
     {
@@ -2169,7 +2169,7 @@
     {
       "url": "./chapter16/read.html",
       "bytes": 7865,
-      "sha256": "7320e4a78329dc5079d4f1d11405705f21dc003aa51c0f361bbbc98d5bf7d1e9",
+      "sha256": "498903b9c2154ab2622e8f1b38757f1c73642de6e323114039215a4396458b48",
       "core": false
     },
     {
@@ -2535,7 +2535,7 @@
     {
       "url": "./chapter2/read.html",
       "bytes": 7905,
-      "sha256": "2e349b92afcc632f15058b89be7ad49a43d3867b428459594b7a137a2755804e",
+      "sha256": "b9b1d426766620dc11ce3f25c42486f8c073acb36ae82c1076729c781d3a7007",
       "core": true
     },
     {
@@ -2913,7 +2913,7 @@
     {
       "url": "./chapter3/read.html",
       "bytes": 7865,
-      "sha256": "1a818815c3a5c65df38488abe8624fb7da53c7c3c4fcf7bb599998c79a39383d",
+      "sha256": "8dc58b69c95d2ada7e7c0bbf1faf36f744b07c8d5b74d8213f02c0e5531b30c3",
       "core": false
     },
     {
@@ -3243,7 +3243,7 @@
     {
       "url": "./chapter4/read.html",
       "bytes": 7853,
-      "sha256": "3d0e777d85499c9c3abfdab5fee1c7577fcdeaea6a76d230290ef348b071a9b7",
+      "sha256": "b1eb3bfb22ab6dda639d4986d1052393c4c3b9f7f93311e4742c7440b946430c",
       "core": false
     },
     {
@@ -3561,7 +3561,7 @@
     {
       "url": "./chapter5/read.html",
       "bytes": 7850,
-      "sha256": "f32382c04b5fe25c6228dd6ad177dfe14b7e94217372df66a9414ce2c6fc881d",
+      "sha256": "592db099df8f13dbcbe86a6708f44a40b67e051bd27166fee3c3c8625f5dfcb1",
       "core": false
     },
     {
@@ -3897,7 +3897,7 @@
     {
       "url": "./chapter6/read.html",
       "bytes": 7850,
-      "sha256": "a13c14237fd8d6e14cf0b9cec0e2ce38381e68683f9e11e972d168aaf935d3dc",
+      "sha256": "071bb33199c17fb05968996c21ba84ae2b47c0d064fd829738fd443eb31f5a53",
       "core": false
     },
     {
@@ -4293,7 +4293,7 @@
     {
       "url": "./chapter7/read.html",
       "bytes": 7859,
-      "sha256": "35447cd5312988715ab84038e7e8548be456e16faf8f0b4c857fff6b29a9fe2f",
+      "sha256": "11b8bf340e6da5de6c58a904096167f08de844380648a3195fd975530d3f9908",
       "core": false
     },
     {
@@ -4557,7 +4557,7 @@
     {
       "url": "./chapter8/read.html",
       "bytes": 7877,
-      "sha256": "ae37577e602ef3b4ad123efdf5336b548fa404b1829ede9589b99c63e93e7e3c",
+      "sha256": "681cfdb0f1336c0e8c2f336b1465a3e911ed42f4049df37bcaaf83eb13748982",
       "core": false
     },
     {
@@ -4893,7 +4893,7 @@
     {
       "url": "./chapter9/read.html",
       "bytes": 7877,
-      "sha256": "dc91d0e549bef93b3fd3b708c3d6badc2524cc4be76169ef8b55c90ace394718",
+      "sha256": "4631af3731a0e924f9ea7deb3a10e0c805e2dc305fcc29f1323d72f9fc77912c",
       "core": false
     },
     {
@@ -5211,7 +5211,7 @@
     {
       "url": "./chinese-books.html",
       "bytes": 1814,
-      "sha256": "f0f56f4cf774bbcfd3c0f16681a5b00c5b6502c365be964dfaa79b3e0faccc69",
+      "sha256": "1b1764e626aa4a9ee42da14143a452478068a72ecf8625f77d1cef78a53c334c",
       "core": true
     },
     {
@@ -5241,7 +5241,7 @@
     {
       "url": "./english-books.html",
       "bytes": 2304,
-      "sha256": "3654846b31aa70be7982fd15bff51e90b137d7de764bdd62be2129a0ec578609",
+      "sha256": "e64657fde8cd5e857ade9fec879cfb18a775bfa49f5360aea616c5eb33385673",
       "core": true
     },
     {
@@ -5397,7 +5397,7 @@
     {
       "url": "./read-v23.html",
       "bytes": 7966,
-      "sha256": "25f7d99bf09d6ceed3f1b24d25ad3e999674f382fb2d83996b9315b2cf1503dd",
+      "sha256": "668f5be4c68584302c604b3f050c0e8d4199ea8502e9c68b2e5fa0e9ecb2e4b4",
       "core": true
     },
     {
@@ -6129,7 +6129,7 @@
     {
       "url": "./zh-chapter1-story-v11/read.html",
       "bytes": 7388,
-      "sha256": "0fdd50ec21ab317338c2ebed681a873d6a2879f8036504b449a7e2ee7a20983a",
+      "sha256": "2c1623d42a46331b450f97ac23e15e09786d26c10bd22b2b3c3bfd2d587dfe8a",
       "core": false
     },
     {
@@ -7395,7 +7395,7 @@
     {
       "url": "./zh-chapter2-story-v2/read.html",
       "bytes": 7706,
-      "sha256": "a9f0e4ab8d8520a9250bb1a6629b04a2d4b3fc2b953353fe91e3226da127964f",
+      "sha256": "1614b002301958cbee1e2c61fc98faea5cadf6d1f2b96baa78ef3a9559d711c6",
       "core": false
     },
     {
@@ -7959,7 +7959,7 @@
     {
       "url": "./zh-chapter3-story-v2/read.html",
       "bytes": 7694,
-      "sha256": "27e4f0e675faf413bf41200d91f9f71ba514180064e59f99b0c792d86a68e73c",
+      "sha256": "c4364e799437913ad139aca972573f5eda7476950c67e0f5102f569a330a3157",
       "core": false
     },
     {
@@ -8625,7 +8625,7 @@
     {
       "url": "./zh-chapter4-story-v2/read.html",
       "bytes": 7730,
-      "sha256": "b4730bc1ce1f6fbab29a0e98ef4b51fb867fbef91ce6dbad9c43830ec5f7fe7f",
+      "sha256": "2b524c0095ed0c1ae19f1abb3bc56208811ff3d483b0083d5f85a3d7800aa5c2",
       "core": false
     },
     {
@@ -9207,7 +9207,7 @@
     {
       "url": "./zh-chapter5-story-v2/read.html",
       "bytes": 7706,
-      "sha256": "b844554e0e3d6ba4b2308fe3cd9b2c91c26bcd77bc0b9fbed5f4dcf77a4b0fc1",
+      "sha256": "8d6a519b38a6af806e61a93608c9c2c7c612727a9b6a44b72b412b41a1393db1",
       "core": false
     },
     {
@@ -9585,7 +9585,7 @@
     {
       "url": "./zh-chapter6-story-v2/read.html",
       "bytes": 7670,
-      "sha256": "969ccbac7e9f7eea752b69d90ca68c52bc20493237b6d4c9e2fd7e3f0bd5687e",
+      "sha256": "dcea436fe5ca4fd0790aa8f187154df26254f059208a3d54ff42bd945ea9a094",
       "core": false
     },
     {
@@ -9748,6 +9748,24 @@
       "url": "./reading-progress-v4.css",
       "bytes": 4520,
       "sha256": "5b50d3d7dbb96b5f631e58ddb08f99e154f46cb1f383103e5e04e818c8e97421",
+      "core": true
+    },
+    {
+      "url": "./reading-progress-v5.js",
+      "bytes": 15690,
+      "sha256": "8bf119c5ff9f9535b216bf69bf6ab50323480101a70aff0091604dbbf40e1244",
+      "core": true
+    },
+    {
+      "url": "./reading-progress-v5.css",
+      "bytes": 5438,
+      "sha256": "6f0645c4ad575910fde64771f10538561af1e842ad2d5b3ac180390b00cfd227",
+      "core": true
+    },
+    {
+      "url": "./offline-v24.js",
+      "bytes": 1698,
+      "sha256": "a128ab7fe7d23bcc13d88e191c41048911ebb7b4e6b55339565080ae1fa8512b",
       "core": true
     }
   ],

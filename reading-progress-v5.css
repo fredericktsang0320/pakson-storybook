@@ -1,0 +1,56 @@
+.reread-toggle{display:none!important}
+.book-link[aria-disabled="true"]{cursor:default}
+.locked-cover{position:relative;display:block;width:100%;max-height:84%;min-height:0}
+.locked-cover img{max-height:100%}
+.book-lock{position:absolute;right:5%;bottom:5%;display:grid;place-items:center;width:clamp(22px,5vw,32px);aspect-ratio:1;border-radius:50%;background:#fff3d9;color:#573720;box-shadow:0 1px 4px #58361c80;pointer-events:none}
+.book-lock svg{display:block;width:67%;height:67%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* Closing-logo unlock celebration toast */
+.pakson-unlock-toast{position:absolute;left:50%;bottom:4%;z-index:240;max-width:92%;padding:8px 18px;border:2px solid #d9a43b;border-radius:999px;background:rgba(255,248,224,.95);color:#5c3718;font:700 clamp(14px,2.2vw,19px)/1.25 -apple-system,BlinkMacSystemFont,"PingFang HK","Noto Sans TC",system-ui,sans-serif;white-space:nowrap;box-shadow:0 6px 20px rgba(88,54,28,.24);pointer-events:none;opacity:0;transform:translateX(-50%) translateY(10px);transition:opacity .26s ease,transform .26s ease}
+.pakson-unlock-toast[data-visible="true"]{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* Cover-page full-book audio preload gate (blocks turning until 100% loaded) */
+.book-shell.pakson-gate-locking .book-controls{z-index:480}
+.book-shell.pakson-gate-locking #menuButton{pointer-events:none;opacity:.4}
+.book-shell.pakson-gate-locking .next-page-hint{visibility:hidden!important;pointer-events:none!important}
+.book-shell.pakson-gate-locking #zhActivity{pointer-events:none!important}
+
+.pakson-cover-gate{position:absolute;inset:0;z-index:460;display:flex;align-items:flex-end;justify-content:center;padding:0 16px 6%;background:linear-gradient(180deg,rgba(24,44,67,0) 45%,rgba(24,44,67,.22) 100%);pointer-events:auto;touch-action:none}
+.pakson-cover-gate[hidden]{display:none}
+
+.pakson-gate-card{width:min(86%,380px);padding:12px 16px 14px;border:2px solid #e5b74a;border-radius:18px;background:rgba(255,250,236,.95);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(45,28,12,.26);color:#4d3118;font-family:-apple-system,BlinkMacSystemFont,"PingFang HK","Noto Sans TC",system-ui,sans-serif}
+.pakson-gate-head{display:flex;align-items:center;gap:8px;margin-bottom:9px;font-size:14px;font-weight:700;line-height:1.25}
+.pakson-gate-spinner{width:14px;height:14px;flex:none;border:2.2px solid rgba(217,155,36,.28);border-top-color:#d98b1e;border-radius:50%;box-sizing:border-box;animation:pakson-gate-spin .75s linear infinite}
+.pakson-cover-gate[data-state="error"] .pakson-gate-spinner{border-color:#d64545;background:#d64545;animation:none}
+.pakson-gate-text{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pakson-gate-pct{flex:none;font-variant-numeric:tabular-nums;color:#a86712}
+
+.pakson-gate-track{position:relative;width:100%;height:10px;border-radius:999px;background:rgba(168,103,18,.16);overflow:hidden}
+.pakson-gate-fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#f0bc42,#e38d1a);transition:width .16s ease-out}
+.pakson-cover-gate[data-state="error"] .pakson-gate-fill{background:#d64545}
+
+.pakson-gate-retry{margin-top:10px;width:100%;min-height:36px;padding:6px 14px;border:0;border-radius:999px;background:#d98b1e;color:#fff;font:700 14px/1.2 inherit;cursor:pointer}
+.pakson-gate-retry[hidden]{display:none}
+
+/* Ready-to-read start icon button (appears ONLY after 100% audio preload completes) */
+.pakson-ready-icon{position:absolute;left:50%;bottom:5.5%;transform:translateX(-50%);z-index:450;display:inline-flex;align-items:center;gap:10px;padding:8px 20px 8px 10px;border:2.5px solid #e6b43d;border-radius:999px;background:rgba(255,250,234,.96);color:#503116;font:800 clamp(15px,2.4vw,19px)/1.2 -apple-system,BlinkMacSystemFont,"PingFang HK","Noto Sans TC",system-ui,sans-serif;box-shadow:0 8px 24px rgba(58,36,14,.28);cursor:pointer;pointer-events:auto;-webkit-tap-highlight-color:transparent;animation:pakson-ready-pop .32s cubic-bezier(.2,.9,.3,1.15) both,pakson-ready-pulse 2s ease-in-out .4s infinite}
+.pakson-ready-icon[hidden]{display:none}
+.pakson-ready-circle{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#f5c84c,#e38f1c);color:#fff;box-shadow:0 2px 8px rgba(217,139,30,.45)}
+.pakson-ready-circle svg{width:18px;height:18px;fill:currentColor;margin-left:2px}
+.pakson-ready-label{white-space:nowrap}
+
+@keyframes pakson-gate-spin{to{transform:rotate(360deg)}}
+@keyframes pakson-ready-pop{0%{transform:translateX(-50%) scale(.92)}100%{transform:translateX(-50%) scale(1)}}
+@keyframes pakson-ready-pulse{0%,100%{box-shadow:0 8px 24px rgba(58,36,14,.28),0 0 0 0 rgba(240,188,66,.5)}50%{box-shadow:0 8px 24px rgba(58,36,14,.28),0 0 0 8px rgba(240,188,66,0)}}
+
+@media (max-width:600px){
+  .pakson-unlock-toast{bottom:2.2%;padding:4px 12px;border-width:1.5px;font-size:12px}
+  .pakson-cover-gate{padding:0 12px 4%}
+  .pakson-gate-card{width:min(90%,300px);padding:9px 12px 11px;border-radius:14px}
+  .pakson-gate-head{font-size:12px;margin-bottom:7px;gap:6px}
+  .pakson-gate-spinner{width:12px;height:12px}
+  .pakson-gate-track{height:8px}
+  .pakson-ready-icon{bottom:4%;gap:7px;padding:6px 14px 6px 7px;border-width:2px;font-size:13px}
+  .pakson-ready-circle{width:28px;height:28px}
+  .pakson-ready-circle svg{width:14px;height:14px}
+}
