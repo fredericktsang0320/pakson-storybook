@@ -214,6 +214,66 @@
       "cover": "./zh-chapter1-story-v11/pages/p00.webp",
       "cover_alt": "柏宸和熊貓領隊拿着紅色旅行冊的《我愛中國》封面",
       "href": "./zh-chapter1-story-v11/read.html"
+    },
+    {
+      "id": "pakson-k3-zh-02",
+      "title": "起飛吧！得得",
+      "subtitle": "Pakson 陪小天鵝得得食健康早餐、做熱身飛上天",
+      "subject": "chinese",
+      "level": "K3",
+      "page_count": 49,
+      "cover": "./zh-chapter2-story-v2/pages/p00.webp",
+      "cover_alt": "《起飛吧！得得》封面：Pakson 同小天鵝得得喺荷蘭湖畔準備起飛",
+      "href": "./zh-chapter2-story-v2/read.html",
+      "entry_audio": "./zh-chapter2-story-v2/audio/p00.mp3"
+    },
+    {
+      "id": "pakson-k3-zh-03",
+      "title": "拯救小海豚",
+      "subtitle": "Pakson 喺海邊勇敢救小海豚，再探企鵝同北極熊",
+      "subject": "chinese",
+      "level": "K3",
+      "page_count": 36,
+      "cover": "./zh-chapter3-story-v2/pages/p00.webp",
+      "cover_alt": "《拯救小海豚》封面：Pakson 喺澳洲海灘拯救小海豚",
+      "href": "./zh-chapter3-story-v2/read.html",
+      "entry_audio": "./zh-chapter3-story-v2/audio/p00.mp3"
+    },
+    {
+      "id": "pakson-k3-zh-04",
+      "title": "巴特一家的新生活",
+      "subtitle": "Pakson 做小導遊，帶新鄰居行社區同周遊歎美食",
+      "subject": "chinese",
+      "level": "K3",
+      "page_count": 44,
+      "cover": "./zh-chapter4-story-v2/pages/p00.webp",
+      "cover_alt": "《巴特一家的新生活》封面：Pakson 歡迎新鄰居巴特一家",
+      "href": "./zh-chapter4-story-v2/read.html",
+      "entry_audio": "./zh-chapter4-story-v2/audio/p00.mp3"
+    },
+    {
+      "id": "pakson-k3-zh-05",
+      "title": "溫習樂大挑戰",
+      "subtitle": "Pakson 同小熊貓闖八大嘉年華攤位，一撳過關",
+      "subject": "chinese",
+      "level": "K3",
+      "page_count": 39,
+      "cover": "./zh-chapter5-story-v2/pages/p00.webp",
+      "cover_alt": "《溫習樂大挑戰》封面：Pakson 同小熊貓嘅中文嘉年華",
+      "href": "./zh-chapter5-story-v2/read.html",
+      "entry_audio": "./zh-chapter5-story-v2/audio/p00.mp3"
+    },
+    {
+      "id": "pakson-k3-zh-06",
+      "title": "三字經",
+      "subtitle": "Pakson 同小熊貓展開古書卷軸，讀經典玩接句",
+      "subject": "chinese",
+      "level": "K3",
+      "page_count": 22,
+      "cover": "./zh-chapter6-story-v2/pages/p00.webp",
+      "cover_alt": "《三字經》封面：Pakson 同小熊貓喺書房展開《三字經》古書卷軸",
+      "href": "./zh-chapter6-story-v2/read.html",
+      "entry_audio": "./zh-chapter6-story-v2/audio/p00.mp3"
     }
   ]
 }
